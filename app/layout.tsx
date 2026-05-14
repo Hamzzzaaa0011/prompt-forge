@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Manrope, JetBrains_Mono } from "next/font/google";
 
 import "./globals.css";
 import { LenisProvider } from "@/components/LenisProvider";
 
-const inter = Inter({
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-manrope",
   weight: ["400", "500", "600", "700", "800"],
   display: "swap",
 });
@@ -38,8 +38,21 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase,
-  title: "PromptForge — Transform Any Text Into a Masterful AI Prompt",
-  description: "Paste any text and receive a masterfully engineered AI prompt. PromptForge transforms rough input into structured, high-quality prompts.",
+  title: "PromptForge — Cinematic AI Prompt Studio",
+  description: "Craft prompts like a studio, not a script. PromptForge is a cinematic prompt workspace for creators who want clarity, speed, and output that feels intentional.",
+  keywords: ["ai", "prompt-engineering", "nextjs", "tailwindcss", "gemini-api", "groq", "ui-ux", "creative-tools", "developer-tools"],
+  authors: [{ name: "Hamza Malik", url: "https://github.com/Hamzzzaaa0011" }],
+  openGraph: {
+    title: "PromptForge — Cinematic AI Prompt Studio",
+    description: "Craft prompts like a studio, not a script. A cinematic prompt workspace for creators who want clarity, speed, and intentional output.",
+    siteName: "PromptForge",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "PromptForge — Cinematic AI Prompt Studio",
+    description: "Craft prompts like a studio, not a script.",
+  },
 };
 
 export default function RootLayout({
@@ -50,7 +63,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${inter.variable} ${jetBrainsMono.variable} antialiased`}
+        className={`${manrope.variable} ${jetBrainsMono.variable} antialiased`}
         style={{ background: "var(--bg)", color: "var(--text)" }}
       >
         {/* ── Global noise texture overlay ── */}
@@ -63,15 +76,11 @@ export default function RootLayout({
           style={{ pointerEvents: "none" }}
         />
 
-        {/* ── Ambient gradient glow ── */}
+        {/* ── Ambient gradient glow (slow shift animation) ── */}
         <div
-          className="fixed inset-0 -z-10"
+          className="ambient-glow fixed inset-0 -z-10"
           aria-hidden="true"
-          style={{
-            pointerEvents: "none",
-            background:
-              "radial-gradient(ellipse at 20% 20%, rgba(124, 58, 237, 0.1), transparent 50%), radial-gradient(ellipse at 80% 80%, rgba(124, 58, 237, 0.06), transparent 40%)",
-          }}
+          style={{ pointerEvents: "none" }}
         />
 
         <LenisProvider>{children}</LenisProvider>

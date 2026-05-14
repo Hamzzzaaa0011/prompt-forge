@@ -18,6 +18,8 @@ const config: Config = {
         "accent-glow": "var(--accent-glow)",
         "accent-soft": "var(--accent-soft)",
         primary: "var(--accent)",
+        cyan: "var(--cyan)",
+        "cyan-glow": "var(--cyan-glow)",
         text: "var(--text)",
         "text-secondary": "var(--text-secondary)",
         "text-muted": "var(--text-secondary)",
@@ -31,12 +33,13 @@ const config: Config = {
         "22": "88px",
       },
       fontFamily: {
-        sans: ["var(--font-inter)", "Inter", "sans-serif"],
+        sans: ["var(--font-manrope)", "Manrope", "sans-serif"],
         mono: ["var(--font-jetbrains)", "JetBrains Mono", "monospace"],
       },
       fontSize: {
-        "hero": ["clamp(64px, 8vw, 140px)", { lineHeight: "0.95", letterSpacing: "-0.04em", fontWeight: "800" }],
+        "hero": ["clamp(56px, 7vw, 120px)", { lineHeight: "0.95", letterSpacing: "-0.04em", fontWeight: "800" }],
         "heading": ["clamp(36px, 5vw, 64px)", { lineHeight: "1.1", letterSpacing: "-0.03em", fontWeight: "600" }],
+        "subheading": ["clamp(18px, 2vw, 22px)", { lineHeight: "1.6", fontWeight: "400" }],
         "body": ["17px", { lineHeight: "1.75", fontWeight: "400" }],
       },
       borderRadius: {

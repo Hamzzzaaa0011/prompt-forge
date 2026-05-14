@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F1A"/>
+      <stop offset="55%" stop-color="#13243A"/>
+      <stop offset="100%" stop-color="#0E3A2D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7FE5F5"/>
+      <stop offset="100%" stop-color="#9AF2B7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="220" cy="140" r="120" fill="#1C2D46" opacity="0.6"/>
+  <circle cx="980" cy="520" r="180" fill="#1B4B3A" opacity="0.5"/>
+  <rect x="120" y="130" width="960" height="415" rx="24" fill="#0E1828" opacity="0.85" stroke="#1E2A3A"/>
+  <rect x="170" y="180" width="300" height="12" rx="6" fill="url(#accent)"/>
+  <rect x="170" y="210" width="460" height="10" rx="5" fill="#223248"/>
+  <rect x="170" y="235" width="520" height="10" rx="5" fill="#223248"/>
+  <rect x="170" y="260" width="420" height="10" rx="5" fill="#223248"/>
+  <rect x="170" y="300" width="780" height="160" rx="16" fill="#111F33" stroke="#1D2C43"/>
+  <text x="170" y="420" fill="#7FE5F5" font-family="Manrope, Arial, sans-serif" font-size="22">PromptForge</text>
+  <text x="170" y="452" fill="#CFE7F1" font-family="Manrope, Arial, sans-serif" font-size="16">Cinematic prompt studio</text>
+  <text x="170" y="490" fill="#7A8DA8" font-family="Manrope, Arial, sans-serif" font-size="12">Replace with a real screenshot</text>
+</svg>
