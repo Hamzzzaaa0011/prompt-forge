@@ -32,7 +32,7 @@ PromptForge is a sophisticated Next.js application designed for prompt engineeri
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/hamzzaahhhhh-spec/prompt-forge.git
+   git clone https://github.com/Hamzzzaaa0011/prompt-forge.git
    cd prompt-forge
    ```
 
